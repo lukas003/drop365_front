@@ -1,0 +1,26 @@
+  # version: '3.9'
+
+  # services:
+  # angular-app:
+  #   container_name: angular-prod
+  #   build:
+  #     context: .
+  #     dockerfile: Dockerfile.prod
+  #   ports:
+  #     - "80:80"
+  #   environment:
+  #     - NODE_ENV=production
+  #   command: >
+  #     sh -c "ng build --prod && npx http-server -p 80 -c-1 ./dist/drop365"
+
+
+  version: '3.9'
+
+  services:
+    angular-prod:
+      container_name: angular-prod
+      build:
+        context: .
+        dockerfile: Dockerfile.prod
+      ports:
+        - "80:80"
